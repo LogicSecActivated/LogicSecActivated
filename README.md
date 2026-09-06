@@ -50,7 +50,7 @@ Deep expertise in Windows internals, telemetry evasion, in‑memory execution, a
 - UI‑based payload builder (Raw PS1, IEX cradles, Base64 EncodedCommand)  
 - Variable obfuscation support
 
-### [logicesecCMD](https://github.com/LogicSecActivated/logicesecCMD)
+### [LogicSecCMD](https://github.com/LogicSecActivated/LogiceSecCMD)
 *In‑Process command interpreter for telemetry elimination*
 
 - Custom lexer & recursive AST parser  
