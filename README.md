@@ -1,16 +1,68 @@
-## Hi there 👋
+# 👋 Welcome to LogicSecActivated
 
-<!--
-**LogicSecActivated/LogicSecActivated** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Offensive Security Researcher | Red Team Tool Developer**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+Passionate about adversary simulation, malware R&D, and custom C2 engineering.  
+Deep expertise in Windows internals, telemetry evasion, in‑memory execution, and stealthy implant development for enterprise perimeter testing.
+
+- 🔭 Currently diving deeper into kernel‑mode bypass techniques  
+- 🌱 Always researching new EDR/AV evasion primitives  
+- 👯 Open to collaborating on offensive security tooling  
+- 💬 Ask me about **C2 architectures**, **shellcode loaders**, and **Windows internals**
+
+---
+
+## 🛠️ Technical Skills
+
+### Offensive Tradecraft
+- Adversary Simulation & Emulation  
+- EDR/AV Evasion (Indirect Syscalls, HWBP+VEH, call‑stack spoofing)  
+- Custom C2 Architecture & Protocol Design  
+- In‑Memory Execution & Process Injection  
+- Lateral Movement (WinRM/WMI, SMB, RPC)  
+- Credential Access (DPAPI, browser vaults)  
+- DLL Sideloading / Proxying
+
+### Engineering & APIs
+- **Languages:** Modern C++ (C++17), C, PowerShell  
+- **APIs:** Win32 API, Native API (NTDLL), http.sys, Winsock  
+- **I/O:** Asynchronous I/O, SMB Named Pipes, HTTP/S  
+- **Cloud APIs:** Dropbox, Microsoft Graph
+
+### Security Tools
+- LogicSec C2 | Adaptix C2 | Cobalt Strike (BOF dev)  
+- Metasploit | Sysinternals | x64dbg | Wazuh
+
+---
+
+## 📂 Highlighted Projects
+
+### [LogicSec C2 Framework](https://github.com/LogicSecActivated/LogicSec-C2)
+*Custom C2 with asynchronous TeamServer & stealthy listener management*
+
+- Windows `http.sys` API for covert listener registration  
+- Child‑scope execution engine with [ScriptBlock] sandboxing  
+- Modular "PowerShell Extensions" (PSXs) for in‑memory execution  
+- UI‑based payload builder (Raw PS1, IEX cradles, Base64 EncodedCommand)  
+- Variable obfuscation support
+
+### [logicesecCMD](https://github.com/LogicSecActivated/logicesecCMD)
+*In‑Process command interpreter for telemetry elimination*
+
+- Custom lexer & recursive AST parser  
+- Multithreaded anonymous pipe executor (`|`, `&&`, `||`, `2>&1`, grouping)  
+- No `cmd.exe` spawning → eliminates Sysmon EID 1 alerts  
+- In‑process Windows discovery utilities (whoami, tasklist, netstat, ipconfig, etc.)  
+- `PROC_THREAD_ATTRIBUTE_HANDLE_LIST` for secure external fallback execution
+
+---
+
+> *"The only way to truly understand a system is to break it – then build it back stronger."*
+
+---
+
+*Maintained by [LogicSecActivated](https://github.com/LogicSecActivated)*
