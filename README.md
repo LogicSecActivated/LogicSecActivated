@@ -42,16 +42,16 @@ Deep expertise in Windows internals, telemetry evasion, in‑memory execution, a
 ## 📂 Highlighted Projects
 
 ### [LogicSec C2 Framework](https://github.com/LogicSecActivated/LogicSecC2)
-*Custom C2 with asynchronous TeamServer & stealthy listener management*
+*Custom C2 with asynchronous TeamServer & hot-loadable PSX Modules*
 
-- Windows `http.sys` API for covert listener registration  
+- Windows `http.sys` API for listener registration  
 - Child‑scope execution engine with [ScriptBlock] sandboxing  
 - Modular "PowerShell Extensions" (PSXs) for in‑memory execution  
 - UI‑based payload builder (Raw PS1, IEX cradles, Base64 EncodedCommand)  
-- Variable obfuscation support
+- Variable basic obfuscation support
 
 ### [LogicSecCMD](https://github.com/LogicSecActivated/LogicSecCMD)
-*In‑Process command interpreter for telemetry elimination*
+*In‑Process command interpreter for process creation telemetry elimination*
 
 - Custom lexer & recursive AST parser  
 - Multithreaded anonymous pipe executor (`|`, `&&`, `||`, `2>&1`, grouping)  
