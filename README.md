@@ -41,7 +41,7 @@ Deep expertise in Windows internals, telemetry evasion, in‑memory execution, a
 
 ## 📂 Highlighted Projects
 
-### [LogicSec C2 Framework](https://github.com/LogicSecActivated/LogicSec-C2)
+### [LogicSec C2 Framework](https://github.com/LogicSecActivated/LogicSecC2)
 *Custom C2 with asynchronous TeamServer & stealthy listener management*
 
 - Windows `http.sys` API for covert listener registration  
